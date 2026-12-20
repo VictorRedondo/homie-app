@@ -1,42 +1,84 @@
+<div align="center">
+
+<img src="assets/icon.png" width="128" height="128" alt="Homie icon">
+
 # Homie
 
 **The unified Home menu for Android handhelds.**
 
-Press Home while you play and Homie opens one pause menu for every emulator and Android game: resume, go home, close the game, screenshots, covers, achievements and total playtime. Built for handhelds like the AYN Thor, Anbernic and Retroid devices.
+[![Latest release](https://img.shields.io/github/v/release/VictorRedondo/homie-app?include_prereleases&label=release&color=22D3EE&style=for-the-badge)](https://github.com/VictorRedondo/homie-app/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/VictorRedondo/homie-app/total?color=0E7490&style=for-the-badge)](https://github.com/VictorRedondo/homie-app/releases)
+[![Obtainium](https://img.shields.io/badge/Obtainium-add%20app-7C3AED?style=for-the-badge)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/VictorRedondo/homie-app)
+<br>
+[![Website](https://img.shields.io/badge/website-vredondo.com%2Fhomie-111827?style=for-the-badge)](https://vredondo.com/homie/)
+[![Discord](https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/AAzMeAFvfw)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-support-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/vdevaporeta)
 
-🌐 Website: **[vredondo.com/homie](https://vredondo.com/homie)** · 💬 Discord: **[discord.gg/AAzMeAFvfw](https://discord.gg/AAzMeAFvfw)** · ☕ Ko-fi: **[ko-fi.com/vdevaporeta](https://ko-fi.com/vdevaporeta)**
+</div>
 
-> Homie is in **alpha**. Expect rough edges, and please report bugs on Discord.
+## What is Homie?
+
+Every emulator has its own pause menu, hotkeys and quirks. Homie replaces all of them with **one menu**.
+Press **Home** while you play and Homie pauses the game and opens the same menu for every emulator and Android game. Press Home twice to go to your launcher as usual.
+
+- ⏸️ **One pause menu** for RetroArch, PPSSPP, Dolphin, Eden, ARMSX2, melonDS and many more, plus native Android games.
+- 🎮 **Game info**: detects the game, shows its cover, system logo and total playtime.
+- 🖼️ **Covers** from Libretro, SteamGridDB, ScreenScraper and LaunchBox, with a gamepad-friendly cover picker.
+- 📸 **Screenshots** with one button and an in-menu gallery.
+- 🏆 **RetroAchievements**: your latest achievements right in the menu.
+- ❌ **Close games** properly (on AYN devices, or with Shizuku/root).
+- 📱 **Dual-screen ready** (AYN Thor) and fully controllable with a gamepad.
+- 🔒 **No root required**, no ads, no analytics.
+
+## Video
+
+<div align="center">
+
+[![Homie video](https://img.youtube.com/vi/P-WlXQkojZc/maxresdefault.jpg)](https://youtu.be/P-WlXQkojZc)
+
+</div>
 
 ## Install
 
-### With Obtainium (recommended, gets updates automatically)
+### Obtainium (recommended)
+
+Obtainium installs Homie straight from this repository and notifies you of new versions.
+
+<a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/VictorRedondo/homie-app"><img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" height="56" alt="Get it on Obtainium"></a>
 
 1. Install [Obtainium](https://github.com/ImranR98/Obtainium).
-2. Tap **Add App** and paste this URL:
-   `https://github.com/VictorRedondo/homie-app`
+2. Tap the badge above on your device, or in Obtainium tap **Add App** and paste
+   `https://github.com/VictorRedondo/homie-app`.
 3. Tap **Add**, then **Install**.
 
-Obtainium will notify you when a new public version is released here.
+### Manual download
 
-### Manually
-
-Download the latest `.apk` from [Releases](https://github.com/VictorRedondo/homie-app/releases/latest) and open it on your device.
+Download the latest `.apk` from **[Releases](https://github.com/VictorRedondo/homie-app/releases/latest)** and open it on your device.
 
 ### First launch
 
-Homie uses an **accessibility service** to detect the Home button and show its menu. It does not need root.
+Homie uses an **accessibility service** to catch the Home button and show its menu. A setup wizard guides you through it:
 
-- On Android 13+, sideloaded apps must first be allowed to use restricted settings: try to enable Homie in Accessibility once, then go to **App info › ⋮ › Allow restricted settings**. The setup wizard walks you through it.
-- Some regions' Play Protect may warn about apps that use accessibility. Homie is only distributed from this repository.
+1. Open Homie and follow the wizard.
+2. **Android 13+**: sideloaded apps need *restricted settings* allowed. Try to enable Homie in Accessibility once, then go to **App info › ⋮ › Allow restricted settings** and enable it again.
+3. Optional: choose a folder for covers and logs, and your screenshots folder.
+
+> Play Protect may warn about apps that use accessibility. Homie is only distributed from this repository and [vredondo.com/homie](https://vredondo.com/homie/).
+
+**Requirements:** Android 11 or newer. Built for handhelds such as AYN Thor, Anbernic and Retroid devices.
+
+## Status
+
+Homie is in **alpha**: expect rough edges. Report bugs and suggestions on [Discord](https://discord.gg/AAzMeAFvfw), or from the app (**Settings › System › Report a bug**).
+
+Beta builds are available to monthly [Ko-fi](https://ko-fi.com/vdevaporeta) supporters on Discord. This repository only hosts public releases; the source code is not public.
 
 ## Privacy
 
-Homie collects no analytics and has no ads. Your settings, API keys and playtime stay on your device. See the website for details.
-
-## This repository
-
-This repository only hosts public releases. The source code is not public. Beta builds are available to Ko-fi supporters through Discord.
+No analytics, no ads, no account. Your settings, API keys and playtime stay on your device. More on the [website](https://vredondo.com/homie/).
 
 ---
-Built with the help of [Claude](https://claude.ai).
+
+<div align="center">
+Made by Víctor Redondo · Built with the help of <a href="https://claude.ai">Claude</a>
+</div>
