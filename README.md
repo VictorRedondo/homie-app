@@ -63,7 +63,7 @@ Homie uses an **accessibility service** to catch the Home button and show its me
 2. **Android 13+**: sideloaded apps need *restricted settings* allowed. Try to enable Homie in Accessibility once, then go to **App info › ⋮ › Allow restricted settings** and enable it again.
 3. Optional: choose a folder for covers and logs, and your screenshots folder.
 
-> Play Protect may warn about apps that use accessibility. Homie is only distributed from this repository and [vredondo.com/homie](https://vredondo.com/homie/).
+> Play Protect may warn about apps that use accessibility. Homie is only distributed from this repository, [vredondo.com/homie](https://vredondo.com/homie/) and the official [Discord server](https://discord.gg/AAzMeAFvfw) (#downloads).
 
 **Requirements:** Android 11 or newer. Built for handhelds such as AYN Thor, Anbernic and Retroid devices.
 
