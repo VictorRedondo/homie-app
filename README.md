@@ -71,6 +71,10 @@ Homie uses an **accessibility service** to catch the Home button and show its me
 **Verify the APK:** official builds are signed with this certificate (SHA-256):
 `5D:A7:B0:00:F3:49:74:74:27:D0:4B:62:BB:A1:E3:8F:BB:57:32:3C:50:E0:26:BB:79:99:88:0E:34:E0:BA:2C`
 
+## What's new
+
+See the [changelog](CHANGELOG.md) for what changed in each version.
+
 ## Status
 
 Homie is in **early development**: expect rough edges. Report bugs and suggestions on [Discord](https://discord.gg/AAzMeAFvfw), or from the app (**Settings › System › Report a bug**).
