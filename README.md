@@ -21,14 +21,14 @@
 Every emulator has its own pause menu, hotkeys and quirks. Homie replaces all of them with **one menu**.
 Press **Home** while you play and Homie pauses the game and opens the same menu for every emulator and Android game. Press Home twice to go to your launcher as usual.
 
-- ⏸️ **One pause menu** for RetroArch, PPSSPP, Dolphin, Eden, ARMSX2, melonDS and many more, plus native Android games.
-- 🎮 **Game info**: detects the game, shows its cover, system logo and total playtime.
-- 🖼️ **Covers** from Libretro, SteamGridDB, ScreenScraper and LaunchBox, with a gamepad-friendly cover picker.
-- 📸 **Screenshots** with one button and an in-menu gallery.
-- 🏆 **RetroAchievements**: your latest achievements right in the menu.
-- ❌ **Close games** properly (on AYN devices, or with Shizuku/root).
-- 📱 **Dual-screen ready** (AYN Thor) and fully controllable with a gamepad.
-- 🔒 **No root required**, no ads, no analytics.
+- **One pause menu** for RetroArch, PPSSPP, Dolphin, Eden, ARMSX2, melonDS and many more, plus native Android games.
+- **Game info**: detects the game, shows its cover, system logo and total playtime.
+- **Covers** from Libretro, SteamGridDB, ScreenScraper and LaunchBox, with a gamepad-friendly cover picker.
+- **Screenshots** with one button and an in-menu gallery.
+- **RetroAchievements**: your latest achievements right in the menu.
+- **Close games** properly (on AYN devices, or with Shizuku/root).
+- **Dual-screen ready** (AYN Thor) and fully controllable with a gamepad.
+- **No root required**, no ads, no analytics.
 
 ## Video
 
@@ -77,8 +77,8 @@ Beta builds are available to monthly [Ko-fi](https://ko-fi.com/vdevaporeta) supp
 
 No analytics, no ads, no account. Your settings, API keys and playtime stay on your device. More on the [website](https://vredondo.com/homie/).
 
----
+## Disclaimer
 
-<div align="center">
-Made by Víctor Redondo · Built with the help of <a href="https://claude.ai">Claude</a>
-</div>
+Homie is developed by Víctor Redondo with the help of [Claude](https://claude.ai), Anthropic's AI assistant, which was used to write and review much of the code and documentation. Every change is tested on real devices before release.
+
+Homie is not affiliated with any emulator, launcher or device maker mentioned here. All trademarks belong to their owners.
