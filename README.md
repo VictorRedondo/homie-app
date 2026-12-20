@@ -69,9 +69,9 @@ Homie uses an **accessibility service** to catch the Home button and show its me
 
 ## Status
 
-Homie is in **alpha**: expect rough edges. Report bugs and suggestions on [Discord](https://discord.gg/AAzMeAFvfw), or from the app (**Settings › System › Report a bug**).
+Homie is in **early development**: expect rough edges. Report bugs and suggestions on [Discord](https://discord.gg/AAzMeAFvfw), or from the app (**Settings › System › Report a bug**).
 
-Beta builds are available to monthly [Ko-fi](https://ko-fi.com/vdevaporeta) supporters on Discord. This repository only hosts public releases; the source code is not public.
+**Early access builds** (new versions before their public release) are available to monthly [Ko-fi](https://ko-fi.com/vdevaporeta) supporters on Discord. This repository only hosts public releases; the source code is not public.
 
 ## Privacy
 
