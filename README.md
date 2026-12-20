@@ -27,8 +27,9 @@ Press **Home** while you play and Homie pauses the game and opens the same menu 
 - **Screenshots** with one button and an in-menu gallery.
 - **RetroAchievements**: your latest achievements right in the menu.
 - **Close games** properly (on AYN devices, or with Shizuku/root).
-- **Dual-screen ready** (AYN Thor) and fully controllable with a gamepad.
-- **No root required**, no ads, no analytics.
+- **Works with any launcher**: ES-DE, Cocoon, Daijisho, Beacon, Pegasus or just your home screen. Fully controllable with a gamepad.
+- **Full mode with root, Shizuku or AYN mode**, or a **simplified mode** without them. The goal is that none of them will be needed in the future.
+- No ads, no analytics.
 
 ## Video
 
@@ -65,7 +66,7 @@ Homie uses an **accessibility service** to catch the Home button and show its me
 
 > Play Protect may warn about apps that use accessibility. Homie is only distributed from this repository, [vredondo.com/homie](https://vredondo.com/homie/) and the official [Discord server](https://discord.gg/AAzMeAFvfw) (#downloads).
 
-**Requirements:** Android 11 or newer. Built for handhelds such as AYN Thor, Anbernic and Retroid devices.
+**Requirements:** Android 11 or newer.
 
 ## Status
 
