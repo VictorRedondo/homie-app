@@ -1,5 +1,23 @@
 # Changelog
 
+## Homie 0.1.2
+
+**Fixes**
+- With Cocoon on the AYN Thor, "Continue" could leave the game suspended behind Cocoon's screen. The game now always comes back to the front.
+- Closing a game on the AYN Thor no longer leaves the top screen's volume at 0.
+- The game cover no longer peeks out at the top of the screen after the menu closes.
+- "Report a bug" in the quick settings now opens a popup inside the menu (email, copy, Discord or share), and the apps it opens show up on the game's screen instead of the other screen.
+- "App settings" from the menu opens on the game's screen on dual-screen devices.
+- Peanuts Native: the game is now detected from its loading screen, and with AYN, Shizuku or root the game really pauses while the menu is open.
+- Eden, Peanuts, GameNative and similar: the game resumes faster after closing the menu ("tap to continue" is barely visible).
+
+**Small improvements**
+- LaunchBox database download (Integrations) now shows a progress bar with %, time left and MB, and can be cancelled.
+- Emulators and games: new "Reload app list" button, and the list refreshes when you come back to Homie (newly installed apps show up).
+
+Thanks to everyone who reported issues on Discord and Reddit!
+
+
 ## Homie 0.1.1
 
 **Fixes**
