@@ -1,5 +1,24 @@
 # Changelog
 
+## Homie 0.1.3
+
+**New**
+- Update Homie from the app: Settings > About > Updates checks the latest public version, shows what's new and installs it when you tap Update. Nothing is downloaded or installed on its own; the daily check only tells you there is a new version, and you can turn it off.
+- About now shows the version and build at a glance.
+
+**Fixes**
+- The game is still recognized after the device has been asleep for a while with the emulator open (seen with Eden Duo and RetroArch). Needs AYN, Shizuku or root.
+- Sharing the log, email, Discord or a screenshot from the menu no longer resumes the game, and the share window stays open.
+- Playtime only counts while you are actually playing: time with the Homie menu open or the screen off no longer adds up.
+- With the pause menu open and untouched, the screen now turns off after your usual screen timeout (1 minute at least) instead of staying on forever. When you unlock, the menu is back, and it shows up a little sooner.
+- The menu icons and cards no longer show a lighter square inside.
+- Closing a game: the emulator is no longer visible for an instant before the launcher appears.
+- Opening the gallery: the screenshots now fly smoothly to exactly where they end up, however many there are and in the carousel too, and back again when you close it.
+- PokeDaisy: the right game is detected even after it rescans its ROM folders. Needs AYN or root.
+
+Thanks to everyone who reported issues on Discord and Reddit!
+
+
 ## Homie 0.1.2
 
 **Fixes**
