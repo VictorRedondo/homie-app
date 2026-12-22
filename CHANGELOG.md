@@ -10,9 +10,16 @@
 - "App settings" from the menu opens on the game's screen on dual-screen devices.
 - Peanuts Native: the game is now detected from its loading screen, and with AYN, Shizuku or root the game really pauses while the menu is open.
 - Eden, Peanuts, GameNative and similar: the game resumes faster after closing the menu ("tap to continue" is barely visible).
+- PokeDaisy and PPSSPP: the game is detected the first time even when the emulator scans its ROM folder while loading it. PokeDaisy no longer shows "Emulator settings", which could only resume.
+- GameNative no longer picks up a game opened earlier in another emulator.
+- ARMSX2: the menu's closing animation no longer stutters halfway.
+- The screenshot photos no longer look cropped while the menu opens, and the achievements card fades and zooms in instead of popping up.
 
 **Small improvements**
 - LaunchBox database download (Integrations) now shows a progress bar with %, time left and MB, and can be cancelled.
+- Tap a screenshot in the menu's screenshots card to open it full screen.
+- "Close game" now uses an X icon (it looked like a power button). The settings gear next to the Wi-Fi icon is gone: tap "Ⓨ Settings" (or "Ⓑ Back", "Ⓐ Select") in the button guide instead.
+- PICO-8: its games show the PICO-8 system logo.
 - Emulators and games: new "Reload app list" button, and the list refreshes when you come back to Homie (newly installed apps show up).
 
 Thanks to everyone who reported issues on Discord and Reddit!
