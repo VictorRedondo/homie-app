@@ -1,5 +1,14 @@
 # Changelog
 
+## Homie 0.1.3 hotfix 2 (0.1.3.2)
+
+**Fixes**
+- Game detection: after updating Homie or restarting the device, games could stop being recognized in every emulator, and the menu showed only the emulator's name and icon. Homie now recovers on its own.
+- RetroArch, Eden and other emulators: more ways to know which game is open when the usual one fails (some of them need AYN, Shizuku or root access).
+
+Thanks to everyone who reported issues on Discord and Reddit!
+
+
 ## Homie 0.1.3 hotfix (0.1.3.1)
 
 **Fixes**
