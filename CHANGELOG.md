@@ -1,5 +1,13 @@
 # Changelog
 
+## Homie 0.1.3 hotfix 3 (0.1.3.3)
+
+**Fixes**
+- RetroArch on AYN consoles: "Emulator settings" now opens RetroArch's quick menu. Before, RetroArch could show a "Virtual (0/0) not configured" message instead. If you have just opened the game, RetroArch may need you to press a button or move the stick once first.
+
+Thanks to everyone who reported issues on Discord, Ko-fi and Reddit!
+
+
 ## Homie 0.1.3 hotfix 2 (0.1.3.2)
 
 **Fixes**
