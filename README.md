@@ -87,6 +87,6 @@ No analytics, no ads, no account. Your settings, API keys and playtime stay on y
 
 ## Disclaimer
 
-Homie is developed by Víctor Redondo with the help of [Claude](https://claude.ai), Anthropic's AI assistant, which was used to write and review much of the code and documentation. Every change is tested on real devices before release.
+Homie is developed by Víctor Redondo with the help of [Claude AI](https://claude.ai), which was used to write and review much of the code and documentation. Every change is tested on real devices before release.
 
 Homie is not affiliated with any emulator, launcher or device maker mentioned here. All trademarks belong to their owners.
