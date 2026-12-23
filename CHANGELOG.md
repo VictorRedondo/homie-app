@@ -1,5 +1,15 @@
 # Changelog
 
+## Homie 0.1.3 hotfix (0.1.3.1)
+
+**Fixes**
+- Closing a game: the closing screen no longer freezes on a black box for a few seconds (seen with Eden Duo).
+- RetroArch: the game shown in the menu no longer changes to another one when a different app opens a ROM while you play.
+- Gallery: the screenshots card no longer flickers behind it when you switch views or scroll.
+
+Thanks to everyone who reported issues on Discord and Reddit!
+
+
 ## Homie 0.1.3
 
 **New**
