@@ -1,5 +1,21 @@
 # Changelog
 
+## Homie 0.1.3 hotfix 4 (0.1.3.4)
+
+**Fixes**
+- DroidDeck and Peanuts: Homie now shows the game you are actually playing. DroidDeck needs AYN system access, Shizuku or root.
+- AYN consoles: more reliable game detection in GameNative, Eden, PokeDaisy and RetroArch.
+- Cocoon: its suspend screen no longer flashes when you press Continue.
+- Dolphin: Continue takes you back to your game instead of Dolphin's game list. This needs AYN system access, Shizuku or root.
+- RetroArch: Homie picks up changes to its hotkeys right away, without restarting.
+- Long game names now slide from side to side, so you can read them in full.
+
+**New**
+- Choose the region and language for covers and game names, in Settings > Integrations. If a game had its own edition in your country, you get that cover and name.
+
+Thanks to everyone who reported issues on Discord, Ko-fi and Reddit!
+
+
 ## Homie 0.1.3 hotfix 3 (0.1.3.3)
 
 **Fixes**
