@@ -1,5 +1,42 @@
 # Changelog
 
+## Homie 0.2.0
+
+The biggest public update so far. Most of what early access supporters have been testing is now for everyone.
+
+**Two screens (AYN Thor)**
+- The menu now uses both screens: icons on one; game logo, screenshots and achievements on the other.
+- Select shows the game info, X moves the icons to the other screen and L1 puts everything on one.
+
+**Make it yours**
+- Paused game effects: Zoom or 3D, with parallax.
+- Backgrounds with your own color or image, three layouts and several icon styles.
+- Panel look: opacity, blur and a halo in the color you choose.
+
+**Games**
+- Tap the cover to pick another one, and edit a game's name and system.
+- With no game running, many emulators show their own icon and name.
+- Gallery: swipe from one screenshot to the next, and delete several at once.
+
+**And also**
+- Volume and brightness bars on the sides of the menu.
+- Sleep button: turns the screen off with the game paused.
+- Reorganized settings, easier to use with the gamepad, with a live preview of the menu.
+- "Set up RetroArch" on AYN consoles: sets RetroArch's menu button for you.
+- Homie shows you what's new before you update.
+
+**Fixes**
+- The menu no longer opens over the lock screen.
+- RetroArch: Continue takes you back to your game and no longer leaves RetroArch's own menu open.
+- ARMSX1 and PPSSPP: the menu no longer shows the wrong game.
+- Reading a ROM folder no longer counts as opening a game.
+- WatermelonU games now show as Wii U.
+- Importing your settings merges your play time instead of replacing it.
+- Writing text opens your Android keyboard.
+
+Thanks to everyone who tested it and sent reports!
+
+
 ## Homie 0.1.3 hotfix 4 (0.1.3.4)
 
 **Fixes**
